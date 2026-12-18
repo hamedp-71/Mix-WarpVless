@@ -52,7 +52,7 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
-  - name: "⚡️وارپ-1⚡️"
+  - name: "⚡️A-Warp-1⚡️"
     type: masque
     server: 162.159.198.150
     port: 8443
@@ -69,7 +69,7 @@ proxies:
     sni: tgju.org
     network: h2
 
-  - name: "⚡️وارپ-2⚡️"
+  - name: "⚡️A-Warp-2⚡️"
     type: masque
     server: 162.159.198.40
     port: 443
@@ -86,7 +86,7 @@ proxies:
     sni: grok.com
     network: h2
 
-  - name: "⚡️وارپ-3⚡️"
+  - name: "⚡️A-Warp-3⚡️"
     type: masque
     server: 2606:4700:103:0:f8a3:bd8c:e3c4:f8ef
     port: 1701
